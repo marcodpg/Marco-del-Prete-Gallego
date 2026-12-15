@@ -1,130 +1,73 @@
+MARCO DEL PRETE GALLEGO 
 
----
+Desarrollador Web Full Stack Junior | Técnico Superior en Desarrollo de Aplicaciones Web (DAW) 
 
-### Sobre mí
+Alcorcón, Madrid | 633637548 | marcodpg@outlook.com | linkedin.com/in/[usuario] | github.com/marcodpg 
 
-<!--
-  Rellena cada campo con pocas palabras. Mantén los puntos para que
-  las columnas queden alineadas (todas las etiquetas ocupan lo mismo).
-  CLASE ...... lo que eres o quieres ser (tu perfil principal)
-  SUBCLASE ... un segundo perfil o especialidad
-  BASE ....... dónde estudias o trabajas ahora
-  ARMAS ...... tus tecnologías principales
-  IDIOMAS .... idiomas y nivel
-  EN CURSO ... qué estás aprendiendo o en qué proyecto estás ahora
--->
-```
-CLASE ...... Desarrollador de Aplicaciones Web
-SUBCLASE ... Diseñador gráfico
-BASE ....... Vigara FP
-ARMAS ...... Java, JavaScript, PHP, PL/SQL, HTML, CSS
-IDIOMAS .... Español nativo, Inglés B2
-EN CURSO ... Agencia de diseño y desarrollo de páginas web
-```
+Perfil Profesional 
 
-<!--
-  PRESENTACIÓN: 2 o 3 frases en primera persona. Qué haces, qué te
-  gusta y qué buscas (prácticas, primer empleo, colaborar en
-  proyectos...). Evita frases genéricas como "soy una persona
-  trabajadora": cuenta algo concreto que te diferencie.
--->
-Estudio DAW en VIGARA FP y me interesa el desarrollo front-end. Me gusta cuidar los detalles de las interfaces y aprender construyendo proyectos pequeños pero completos. Busco empresa para hacer las prácticas.
+Estudiante de 2º del ciclo de Desarrollo de Aplicaciones Web (DAW) en el Instituto Superior Vigara FP, con formación práctica en desarrollo backend con PHP y MySQL, frontend con HTML5, CSS3, Bootstrap y JavaScript, acceso a datos (JDBC, ORM, XML, JSON), despliegue con Docker y administración de WordPress, Moodle y WooCommerce. Busco incorporarme como desarrollador web junior o en prácticas (FCT) para aplicar buenas prácticas de seguridad, diseño responsive y trabajo con APIs REST. 
 
----
+Habilidades Técnicas 
 
-### Lenguajes y tecnologías
+Backend: PHP 8, programación del lado servidor, Apache, XAMPP, HTTP/HTTPS, sesiones y cookies, formularios GET/POST, validación y escape de datos (htmlspecialchars) 
 
-<!--
-  ICONOS: cambia la lista después de "i=" por tus tecnologías,
-  separadas por comas y sin espacios. Tienes todos los nombres
-  disponibles en https://skillicons.dev (por ejemplo: html, css, js,
-  ts, react, java, py, cs, php, mysql, git, github, vscode, unity,
-  blender, figma, linux, docker...).
-  Pon solo lo que de verdad sabes usar.
--->
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,git,github,vscode&theme=dark" alt="Tecnologías que utilizo">
-</p>
+Frontend: HTML5, CSS3, Flexbox, CSS Grid, diseño responsive, mobile first, media queries, Bootstrap 5, JavaScript, animaciones CSS, SVG, accesibilidad web (WCAG) 
 
----
+APIs y datos: API REST, Fetch API, JSON, XML, DOM, SAX, peticiones asíncronas, Postman, curl 
 
-### Mis proyectos
+Bases de datos: MySQL, MariaDB, SQL, phpMyAdmin, JDBC, operaciones CRUD, sentencias preparadas, transacciones, ORM (mapeo objeto-relacional), bases de datos objeto-relacionales y XML 
 
-<!--
-  TARJETAS DE REPOSITORIOS: sustituye TU_USUARIO, TU_REPO_1 y
-  TU_REPO_2 (aparecen dos veces en cada tarjeta: en el enlace y en la
-  imagen). Los repositorios tienen que ser públicos.
-  Si solo tienes un proyecto, borra el segundo bloque <a>...</a>.
-  Si tienes más, copia un bloque <a>...</a> y cambia el repositorio.
--->
-<p>
-  <a href="https://github.com/marcodpg/Marco-del-Prete">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marcodpg&repo=Marco-del-Prete&hide_border=true&bg_color=232323&title_color=ECE7DA&text_color=A39E92&icon_color=D28A45" alt="Marco-del-Prete">
-  </a>
-</p>
+Ficheros y persistencia: Gestión de ficheros de texto y binarios, acceso secuencial y aleatorio, componentes de acceso a datos 
 
-<!--
-  Describe cada proyecto en una línea: qué es y con qué está hecho.
-  Si es un proyecto de clase, también vale: di qué aprendiste.
--->
-- **Marco-del-Prete**: Mi primer repositorio público.
+Despliegue e infraestructura: Docker, Docker Compose, entornos reproducibles, copias de seguridad y restauración, auditoría, seguridad y mantenimiento, cloud (IaaS, PaaS, SaaS) 
 
----
+Plataformas empresariales: WordPress, desarrollo de plugins para WordPress, Moodle, WooCommerce, ERP y CRM (ERPNext) 
 
-### Mi trayectoria
+Herramientas: VS Code, Git, Composer, terminal, DevTools del navegador, PHP Intelephense 
 
-<!--
-  TRAYECTORIA: de lo más reciente a lo más antiguo.
-  En "Experiencia" incluye trabajos, prácticas, voluntariados o
-  proyectos para clientes, aunque no sean del sector: todo cuenta
-  (atención al público, trabajo en equipo, responsabilidad...).
-  Si todavía no tienes experiencia laboral, borra ese apartado o
-  cámbialo por "Proyectos personales".
-  En "Logros" pon certificados, cursos, premios, hackatones, etc.
--->
-**Formación**
-- **2025 – 2027** · Fullstack Developer — Vigara FP
+Digitalización: Tecnologías habilitadoras digitales (IoT, Big Data, 5G, blockchain, gemelos digitales), entornos IT y OT, inteligencia artificial y machine learning, ciberseguridad y protección de datos 
 
-**Experiencia**
-- **2026 – ACT** · CEO — MDPG Enterprise: Aportar valor a equipos multidisciplinares, controlar los KPI's, hacer Cool Calling.
+Proyectos Académicos 
 
-**Logros y certificaciones**
-- Curso de Git y GitHub (20 h) — Udemy, 2026
-- Participación en un hackatón — Coursera, 2025
+Web de diagnóstico del servidor | PHP, Bootstrap 5, HTTP | 2026 
 
----
+Desarrollé una página PHP que muestra fecha y hora del servidor, versión de PHP, datos de la petición ($_SERVER) y parámetros GET recibidos ($_GET). 
 
-### Estadísticas
+Maqueté la interfaz con Bootstrap 5 y escapé toda la salida con htmlspecialchars para prevenir ataques XSS. 
 
-<!--
-  Solo tienes que sustituir TU_USUARIO (aparece dos veces).
-  Las estadísticas se generan solas con tu actividad pública.
-  Si alguna vez no cargan, es un fallo temporal del servicio externo:
-  vuelve a mirarlo más tarde.
--->
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marcodpg&show_icons=true&hide_border=true&bg_color=232323&title_color=ECE7DA&text_color=A39E92&icon_color=D28A45&locale=es" alt="Estadísticas de GitHub">
-</p>
+Plataforma corporativa AulaNova | Docker, WordPress, Moodle, WooCommerce, ERPNext | 2026 
 
----
+Desplegué WordPress en contenedores con Docker y Docker Compose, con redes y persistencia de datos. 
 
-### Contacto
+Administré portal corporativo, campus virtual (Moodle) y tienda online (WooCommerce): usuarios, roles, permisos, catálogo, inventario y pedidos. 
 
-<!--
-  Sustituye TU_LINKEDIN y TU_EMAIL. Usa un correo profesional
-  (nombre.apellido@...), no uno con apodos.
-  Si no tienes LinkedIn, borra su línea <a>...</a> o cámbiala por tu
-  portfolio web.
--->
-<p>
-  <a href="mailto:marcodpg@outlook.com"><img src="https://img.shields.io/badge/Correo-232323?style=for-the-badge&logo=gmail&logoColor=D28A45" alt="Correo"></a>
-</p>
+Realicé auditoría de seguridad, copias de seguridad y restauración probada; desarrollé un plugin propio para WordPress con validaciones y pruebas. 
 
-<!--
-  FRASE FINAL: escribe una frase propia que te represente (tu lema,
-  algo que te motive...). Evita citas de libros o películas: mejor
-  que sea tuya.
--->
-<p><sub><i>«El tiempo de Dios es perfecto»</i></sub></p>
+Practiqué el ciclo de venta en un ERP/CRM y lo comparé con la tienda online. 
 
-<!-- NO TIENE PORQUE SER EXACTAMENTE ESTA MISMA PLANTILLA, ACTUALIZADLO CON LO QUE NECESITEIS Y QUERAIS, ES PARA QUE VOSOTROS TENGAIS UNA GUIA, CUANTO MAS DETALLADO Y MEJOR MAQUETADO MEJOR-->
+Proyecto final de interfaz web | HTML5, CSS3, JavaScript, Fetch, JSON | 2026 
+
+Diseñé una interfaz responsive y accesible (WCAG, mobile first) que consume una API mediante Fetch y procesa respuestas JSON. 
+
+Educación 
+
+Técnico Superior en Desarrollo de Aplicaciones Web (DAW) 
+
+Instituto Superior Vigara FP | [Ciudad] | 2025 - 2027 (finalización prevista) 
+
+Módulos: Desarrollo Web en Entorno Servidor, Desarrollo de Interfaces Web para Entorno Cliente, Acceso a Datos, Despliegue y Gestión de Aplicaciones Empresariales (Sistemas de Gestión Empresarial), Digitalización aplicada a los sectores productivos. 
+
+[Titulación previa, si la hay] | [Centro] | [Año] 
+
+Idiomas 
+
+Español: nativo 
+
+Inglés: [nivel, p. ej. B1/B2] 
+
+Información Adicional 
+
+Carnet de conducir: [B] | Disponibilidad: [incorporación inmediata / prácticas FCT] 
+
+Certificaciones y cursos: [añadir] 
